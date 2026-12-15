@@ -9,9 +9,6 @@ LLMHarbor is a modified version of [freellmapi](https://github.com/tashfeenahmed
 Tashfeen Ahmed, maintained by Zelvior Labs.
 
 [![CI](https://github.com/Zelvior-Labs/llmharbor/actions/workflows/ci.yml/badge.svg)](https://github.com/Zelvior-Labs/llmharbor/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-
-**English** · [Türkçe](README.tr.md) · [简体中文](README.zh-cn.md) · [Русский](README.ru.md) · [O'zbekcha](README.uz.md)
 
 [Website](https://llmharbor.vercel.app) · [Downloads](https://github.com/Zelvior-Labs/llmharbor/releases) · [Documentation](docs/en/README.md)
 
@@ -142,7 +139,7 @@ top of it, use a paid API.
 
 ## Paid plans
 
-LLMHarbor has no paid plan. Everything in this repository is free under the MIT license.
+LLMHarbor has no paid plan. Everything in this repository is free for personal use under the Zelvior-Labs-Unified-License-1.0.
 
 The original project, freellmapi, offers an optional paid plan at
 [freellmapi.co](https://freellmapi.co/#pricing). The dashboard's **Premium** page and the `license` config
@@ -161,4 +158,4 @@ P.S. If you want to pay for it, use the original tool, which is available at
 
 ## License
 
-[MIT](./LICENSE)
+[Zelvior-Labs-Unified-License-1.0](./LICENSE)
